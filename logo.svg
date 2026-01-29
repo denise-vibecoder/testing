@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Mango Shape -->
+  <defs>
+    <linearGradient id="mangoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFC107;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF9800;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Mango body -->
+  <ellipse cx="100" cy="110" rx="65" ry="75" fill="url(#mangoGradient)" filter="url(#shadow)"/>
+  
+  <!-- Mango stem/leaf -->
+  <path d="M 100 35 Q 105 30, 110 28 Q 115 26, 120 28 Q 122 30, 120 35 Q 118 40, 115 42 Q 110 44, 105 42 Q 100 40, 100 35 Z" fill="#4CAF50" filter="url(#shadow)"/>
+  
+  <!-- Small leaf detail -->
+  <path d="M 110 28 Q 112 25, 115 24 Q 118 25, 118 28 Q 116 31, 113 32 Q 111 31, 110 28 Z" fill="#66BB6A"/>
+  
+  <!-- Mango highlight -->
+  <ellipse cx="80" cy="90" rx="25" ry="30" fill="#FFEB3B" opacity="0.4"/>
+  
+  <!-- Letter C -->
+  <text x="100" y="130" font-family="Comic Sans MS, cursive, sans-serif" font-size="70" font-weight="bold" fill="#2f4f4f" text-anchor="middle" dominant-baseline="middle">C</text>
+  
+  <!-- C letter shadow for depth -->
+  <text x="102" y="132" font-family="Comic Sans MS, cursive, sans-serif" font-size="70" font-weight="bold" fill="#1a2f2f" text-anchor="middle" dominant-baseline="middle" opacity="0.3">C</text>
+</svg>
