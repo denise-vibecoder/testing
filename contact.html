@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Chakrit's Restaurant - Bold Thai Flavors</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Teko:wght@400;500;600;700&family=Prompt:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="decorative-top"></div>
+    <div class="pattern-overlay"></div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="logo-container">
+                <svg class="logo" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Thai-inspired temple roof silhouette -->
+                    <defs>
+                        <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#e9991c;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#d5c194;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#a94e21;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="shadow">
+                            <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#2f4f4f" flood-opacity="0.5"/>
+                        </filter>
+                    </defs>
+                    
+                    <!-- Thai roof structure -->
+                    <path d="M 150 15 L 120 40 L 130 40 L 100 60 L 110 60 L 80 80 L 220 80 L 190 60 L 200 60 L 170 40 L 180 40 Z" 
+                          fill="url(#goldGradient)" filter="url(#shadow)"/>
+                    
+                    <!-- Decorative circles -->
+                    <circle cx="150" cy="25" r="8" fill="#c32f1d" filter="url(#shadow)"/>
+                    <circle cx="130" cy="45" r="5" fill="#e9991c"/>
+                    <circle cx="170" cy="45" r="5" fill="#e9991c"/>
+                    
+                    <!-- Restaurant name -->
+                    <text x="150" y="105" font-family="Bebas Neue, Teko, sans-serif" font-size="28" 
+                          font-weight="bold" fill="#c32f1d" text-anchor="middle" 
+                          filter="url(#shadow)">CHAKRIT'S</text>
+                </svg>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="content-wrapper">
+                <div class="title-section">
+                    <h1 class="page-title">Contact Chakrit's Restaurant</h1>
+                    <p class="page-subtitle">Bold Thai flavors, crafted with pride.</p>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="form-container">
+                    <div class="decorative-corner top-left"></div>
+                    <div class="decorative-corner top-right"></div>
+                    <div class="decorative-corner bottom-left"></div>
+                    <div class="decorative-corner bottom-right"></div>
+                    
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input 
+                                type="text" 
+                                id="fullName" 
+                                name="fullName" 
+                                class="form-input" 
+                                required
+                                placeholder="Enter your full name">
+                            <span class="error-message" id="fullNameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phoneNumber" class="form-label">Phone Number</label>
+                            <input 
+                                type="tel" 
+                                id="phoneNumber" 
+                                name="phoneNumber" 
+                                class="form-input" 
+                                required
+                                placeholder="Enter your phone number">
+                            <span class="error-message" id="phoneNumberError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emailAddress" class="form-label">Email Address</label>
+                            <input 
+                                type="email" 
+                                id="emailAddress" 
+                                name="emailAddress" 
+                                class="form-input" 
+                                required
+                                placeholder="Enter your email address">
+                            <span class="error-message" id="emailAddressError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                class="form-input form-textarea" 
+                                rows="6" 
+                                required
+                                placeholder="Tell us how we can help you..."></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="submit-button">
+                            <span class="button-text">Send Message</span>
+                            <span class="button-icon">→</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3 class="info-title">Location</h3>
+                        <p class="info-text">Bangkok, Rajapark Building<br>Floor 15</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🌶️</div>
+                        <h3 class="info-title">Cuisine</h3>
+                        <p class="info-text">Traditional Thai food<br>with a modern twist</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⭐</div>
+                        <h3 class="info-title">Experience</h3>
+                        <p class="info-text">Bold, confident<br>& expressive dining</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="decorative-bottom"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

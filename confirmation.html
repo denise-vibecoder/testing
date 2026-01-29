@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Chakrit's Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Teko:wght@400;500;600;700&family=Prompt:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="confirmation-page">
+    <div class="decorative-top"></div>
+    <div class="pattern-overlay"></div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="logo-container">
+                <svg class="logo" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Thai-inspired temple roof silhouette -->
+                    <defs>
+                        <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#e9991c;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#d5c194;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#a94e21;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="shadow">
+                            <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#2f4f4f" flood-opacity="0.5"/>
+                        </filter>
+                    </defs>
+                    
+                    <!-- Thai roof structure -->
+                    <path d="M 150 15 L 120 40 L 130 40 L 100 60 L 110 60 L 80 80 L 220 80 L 190 60 L 200 60 L 170 40 L 180 40 Z" 
+                          fill="url(#goldGradient)" filter="url(#shadow)"/>
+                    
+                    <!-- Decorative circles -->
+                    <circle cx="150" cy="25" r="8" fill="#c32f1d" filter="url(#shadow)"/>
+                    <circle cx="130" cy="45" r="5" fill="#e9991c"/>
+                    <circle cx="170" cy="45" r="5" fill="#e9991c"/>
+                    
+                    <!-- Restaurant name -->
+                    <text x="150" y="105" font-family="Bebas Neue, Teko, sans-serif" font-size="28" 
+                          font-weight="bold" fill="#c32f1d" text-anchor="middle" 
+                          filter="url(#shadow)">CHAKRIT'S</text>
+                </svg>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="content-wrapper confirmation-content">
+                <div class="confirmation-animation">
+                    <div class="success-icon-container">
+                        <svg class="success-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="#e9991c" stroke-width="4"/>
+                            <circle cx="50" cy="50" r="35" fill="#d5c194" opacity="0.3"/>
+                            <path d="M 30 50 L 45 65 L 70 35" stroke="#c32f1d" stroke-width="6" 
+                                  fill="none" stroke-linecap="round" stroke-linejoin="round" 
+                                  class="checkmark"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="title-section">
+                    <h1 class="page-title">Contact Chakrit's Restaurant</h1>
+                    <p class="page-subtitle confirmation-subtitle">Thank you for reaching out. We will be in touch soon.</p>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="confirmation-details">
+                    <div class="detail-card">
+                        <div class="detail-icon">✓</div>
+                        <h3 class="detail-title">Message Received</h3>
+                        <p class="detail-text">Your inquiry has been successfully submitted to our team.</p>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">⏰</div>
+                        <h3 class="detail-title">Response Time</h3>
+                        <p class="detail-text">We typically respond within 24 hours during business days.</p>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">💬</div>
+                        <h3 class="detail-title">Stay Connected</h3>
+                        <p class="detail-text">Follow us on social media for the latest updates and specials.</p>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="contact.html" class="back-button">
+                        <span class="button-icon">←</span>
+                        <span class="button-text">Back to Contact</span>
+                    </a>
+                    <a href="#" class="home-button">
+                        <span class="button-text">Visit Homepage</span>
+                        <span class="button-icon">→</span>
+                    </a>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3 class="info-title">Location</h3>
+                        <p class="info-text">Bangkok, Rajapark Building<br>Floor 15</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🌶️</div>
+                        <h3 class="info-title">Cuisine</h3>
+                        <p class="info-text">Traditional Thai food<br>with a modern twist</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⭐</div>
+                        <h3 class="info-title">Experience</h3>
+                        <p class="info-text">Bold, confident<br>& expressive dining</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="decorative-bottom"></div>
+
+    <script src="confirmation-animation.js"></script>
+</body>
+</html>
